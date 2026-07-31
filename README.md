@@ -96,10 +96,6 @@ python app/main.py
 - `app/templates/index.html`: ゲーム画面の HTML テンプレート。
 - `app/static/`: CSS や JavaScript ファイル。
 
-## Supporters
-
-[![note メンバーシップ](https://img.shields.io/badge/note-Membership-41C9B4?style=for-the-badge&logo=note&logoColor=white)](https://note.com/yuki_tech/membership/members)
-
 ## License
 
 Copyright (c) 2026 [yuki-P](https://x.com/yuki_p02)
